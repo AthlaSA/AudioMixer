@@ -12,22 +12,23 @@ Controlla il volume delle singole applicazioni con i tasti funzione e la rotella
 
 - Volume per applicazione, microfono e selezione dispositivi audio.
 - Tasti F1–F11 personalizzabili; F12 apre il mixer.
+- CTRL + ALT + F12 chiude completamente AudioMixer.
 - Mixer compatto e generale, sensibilità della rotella, colori, opacità e supporto multimonitor.
 - Windows Core Audio senza monitoraggio audio continuo.
 - Aggiornamenti integrati su richiesta con verifica SHA-256.
 - Impostazioni scure, menu personalizzati e selettore RGB/HEX.
-- Chiusura sospesa sotto il mouse; ritardo di 1,5 secondi all’uscita del cursore.
+- Chiusura sospesa sotto il mouse; ritardo di 1,5 secondi all'uscita del cursore.
 
 ## 🇬🇧 Features
 
 - Per-app volume, microphone and audio device selection.
 - Custom F1–F11 hotkeys; F12 opens the mixer.
+- CTRL + ALT + F12 completely exits AudioMixer.
 - Compact and full panels, adjustable wheel sensitivity, colors, opacity and multi-monitor support.
 - Native Windows Core Audio without continuous audio polling.
 - On-demand integrated updates with SHA-256 verification.
 - Dark settings, custom dropdowns and RGB/HEX color picker.
 - Hover-aware auto-hide with a 1.5-second delay after the cursor leaves.
-
 ## Screenshots / Immagini
 
 ### Compact mixer / Mixer compatto
@@ -47,12 +48,12 @@ Controlla il volume delle singole applicazioni con i tasti funzione e la rotella
 
 ## Installation and updates / Installazione e aggiornamenti
 
-Scarica ed esegui `AudioMixer_Setup.exe`. Dalla versione 1.1 puoi verificare gli aggiornamenti nelle impostazioni, senza controlli periodici in background.
+Scarica ed esegui `AudioMixer_Setup.exe`.
 
-Download and run `AudioMixer_Setup.exe`. Starting with version 1.1, check for updates from settings, without periodic background checks.
+Nella versione 1.1 è stata implementata la possibilità di verificare, scaricare e installare gli aggiornamenti direttamente dalle impostazioni di AudioMixer, senza controlli periodici in background.
 
-## Compatibility / Compatibilità
+---
 
-Windows 11 x64. Elevated games may require running AudioMixer as administrator. Exclusive fullscreen overlays and compatibility with all anti-cheat systems are not guaranteed. The executable is unsigned.
+Download and run `AudioMixer_Setup.exe`.
 
-Per giochi con privilegi elevati può essere necessario avviare AudioMixer come amministratore. La compatibilità con fullscreen esclusivo e tutti gli anti-cheat non è garantita. L’eseguibile non è firmato digitalmente.
+Version 1.1 introduced the ability to check for, download and install updates directly from AudioMixer's settings, without periodic background checks.
