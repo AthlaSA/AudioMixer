@@ -34,10 +34,10 @@ Controlla il volume delle singole applicazioni con i tasti funzione e la rotella
 ![Compact](compact.png)
 
 ### Settings / Impostazioni
-![Settings](settings.png)
+![Settings](settings.png?v=1.1.1)
 
 ### Hotkeys / Assegnazione tasti
-![Hotkeys](keys.png)
+![Hotkeys](keys.png?v=1.1.1)
 
 ### RGB/HEX color picker / Selettore colori
 ![Colors](colors.png)
