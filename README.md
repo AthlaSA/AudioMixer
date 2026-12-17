@@ -1,75 +1,58 @@
-
 # AudioMixer Ultimate Pro
 
-**Windows 11 x64 · v1.0 · AthlaSA**
+**Windows 11 x64 · v1.1.1 · AthlaSA**
 
-Il tuo audio. Il tuo controllo.
+Controlla il volume delle singole applicazioni con i tasti funzione e la rotella della tastiera. / Control individual application volumes with function keys and your keyboard volume wheel.
 
-Controlla il volume delle singole applicazioni con i tasti funzione e la rotella della tastiera, anche durante il gioco.
+![Mixer](full.png)
 
-Your audio. Your control.
+[Download installer](https://github.com/AthlaSA/AudioMixer/releases/latest/download/AudioMixer_Setup.exe) · [Website](https://athlasa.github.io/AudioMixer/) · [Releases](https://github.com/AthlaSA/AudioMixer/releases)
 
-Control individual application volumes using function keys and your keyboard volume wheel, even while gaming.
+## 🇮🇹 Funzionalità
 
-![AudioMixer](full.png)
+- Volume per applicazione, microfono e selezione dispositivi audio.
+- Tasti F1–F11 personalizzabili; F12 apre il mixer.
+- Mixer compatto e generale, sensibilità della rotella, colori, opacità e supporto multimonitor.
+- Windows Core Audio senza monitoraggio audio continuo.
+- Aggiornamenti integrati su richiesta con verifica SHA-256.
+- Impostazioni scure, menu personalizzati e selettore RGB/HEX.
+- Chiusura sospesa sotto il mouse; ritardo di 1,5 secondi all’uscita del cursore.
 
-## Download
+## 🇬🇧 Features
 
-[![Download](https://img.shields.io/badge/Download-AudioMixer%20v1.0-3498F5?style=for-the-badge)](https://github.com/AthlaSA/AudioMixer/releases/latest/download/AudioMixer_Setup.exe)
+- Per-app volume, microphone and audio device selection.
+- Custom F1–F11 hotkeys; F12 opens the mixer.
+- Compact and full panels, adjustable wheel sensitivity, colors, opacity and multi-monitor support.
+- Native Windows Core Audio without continuous audio polling.
+- On-demand integrated updates with SHA-256 verification.
+- Dark settings, custom dropdowns and RGB/HEX color picker.
+- Hover-aware auto-hide with a 1.5-second delay after the cursor leaves.
 
-[Official website](https://athlasa.github.io/AudioMixer/) · [All releases](https://github.com/AthlaSA/AudioMixer/releases)
-
-## Features / Funzionalità
-
-- Individual application volume control
-- Keyboard volume wheel integration
-- Custom F1–F11 hotkeys
-- F12 opens the full mixer
-- Compact and full mixer interfaces
-- Microphone volume control
-- Audio device selection
-- Adjustable wheel sensitivity
-- Custom colors and opacity
-- Multi-monitor support
-- Native Windows Core Audio
-- No continuous audio polling
-
-## Screenshots
-
-### Full mixer / Mixer generale
-
-![Full mixer](full.png)
+## Screenshots / Immagini
 
 ### Compact mixer / Mixer compatto
-
-![Compact mixer](compact.png)
+![Compact](compact.png)
 
 ### Settings / Impostazioni
-
 ![Settings](settings.png)
 
 ### Hotkeys / Assegnazione tasti
-
 ![Hotkeys](keys.png)
+
+### RGB/HEX color picker / Selettore colori
+![Colors](colors.png)
+
+### Dark dropdowns / Menu a tendina scuri
+![Dropdown](dropdown.png)
+
+## Installation and updates / Installazione e aggiornamenti
+
+Scarica ed esegui `AudioMixer_Setup.exe`. Dalla versione 1.1 puoi verificare gli aggiornamenti nelle impostazioni, senza controlli periodici in background.
+
+Download and run `AudioMixer_Setup.exe`. Starting with version 1.1, check for updates from settings, without periodic background checks.
 
 ## Compatibility / Compatibilità
 
-Windows 11 x64.
+Windows 11 x64. Elevated games may require running AudioMixer as administrator. Exclusive fullscreen overlays and compatibility with all anti-cheat systems are not guaranteed. The executable is unsigned.
 
-Elevated games may require running AudioMixer as administrator. Exclusive fullscreen overlays and compatibility with all anti-cheat systems are not guaranteed. The executable is unsigned.
-
-Durante il gaming potrebbe essere necessario avviare AudioMixer come amministratore. La compatibilità con il fullscreen esclusivo e con tutti i sistemi anti-cheat non è garantita. L'eseguibile non è firmato digitalmente.
-
-## Updates / Aggiornamenti
-
-Current public release: **v1.0**
-
-[View releases and changelog](https://github.com/AthlaSA/AudioMixer/releases)
-
-## Support
-
-[Report a bug or suggest a feature](https://github.com/AthlaSA/AudioMixer/issues)
-
----
-
-© 2026 AthlaSA · AudioMixer Ultimate Pro
+Per giochi con privilegi elevati può essere necessario avviare AudioMixer come amministratore. La compatibilità con fullscreen esclusivo e tutti gli anti-cheat non è garantita. L’eseguibile non è firmato digitalmente.
