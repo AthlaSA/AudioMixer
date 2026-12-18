@@ -1,4 +1,4 @@
-# AudioMixer Ultimate Pro
+# AudioMixer
 
 **Windows 11 x64 · v1.1.2 · AthlaSA**
 
@@ -8,11 +8,11 @@ Controlla il volume delle singole applicazioni con i tasti funzione e la rotella
 
 [Download installer](https://github.com/AthlaSA/AudioMixer/releases/latest/download/AudioMixer_Setup.exe) · [Website](https://athlasa.github.io/AudioMixer/) · [Releases](https://github.com/AthlaSA/AudioMixer/releases)
 
-## Video demo / Video dimostrativo
+## Official trailer / Trailer ufficiale
 
-[![Watch the AudioMixer demo / Guarda la demo](demo-preview.jpg)](https://athlasa.github.io/AudioMixer/#demo)
+[![Watch the AudioMixer trailer / Guarda il trailer](trailer-preview.jpg)](https://athlasa.github.io/AudioMixer/#demo)
 
-[Guarda il video con audio / Watch the video with sound](https://athlasa.github.io/AudioMixer/#demo)
+[Guarda su YouTube / Watch on YouTube](https://www.youtube.com/watch?v=LCTIAVEb2jk)
 
 ## 🇮🇹 Funzionalità
 
